@@ -40,6 +40,7 @@ The system also includes an OLED display, a local webpage, and Blynk IoT monitor
 - Local webpage for monitoring and manual control.
 - Blynk IoT monitoring and control.
 - Automatic and manual operating modes.
+- Adjustable tank-distance calibration.
 
 ---
 
@@ -335,9 +336,44 @@ These are the starting values used in the project code:
 | TDS Decision Limit | 500 ppm |
 | OLED I2C Address | 0x3C |
 
-You may need to change the distance values according to the height and position of your tank and sensor.
+### 🛠️ Changing the Tank Size or Height
 
-The TDS sensor also needs calibration. The 500 ppm value is a project decision threshold, not a guarantee of drinking-water safety.
+You do not have to use exactly the same tank dimensions as this project. You can use a tank of a different height by changing the distance calibration values in the ESP32 code.
+
+Find these lines in your `.ino` file:
+
+```cpp
+const float EMPTY_DISTANCE = 10.5;
+const float FULL_DISTANCE  = 2.0;
+```
+
+Change the values according to your tank:
+
+- `EMPTY_DISTANCE`: Distance from the ultrasonic sensor to the water level when the tank is considered empty.
+- `FULL_DISTANCE`: Distance from the ultrasonic sensor to the water level when the tank is considered full.
+
+**How to calibrate your tank:**
+
+1. Mount the ultrasonic sensor at the top of your tank, facing down towards the water.
+2. Measure the distance from the sensor to the bottom of the empty tank.
+3. Use this measurement for `EMPTY_DISTANCE`.
+4. Fill the tank to the maximum safe water level.
+5. Measure the distance from the sensor to the water surface.
+6. Use this measurement for `FULL_DISTANCE`.
+7. Upload the updated code and test the displayed water-level percentage.
+
+**Example:** If your empty tank distance is 20 cm and your full tank distance is 3 cm, use:
+
+```cpp
+const float EMPTY_DISTANCE = 20.0;
+const float FULL_DISTANCE  = 3.0;
+```
+
+Make sure the sensor is mounted securely and that the water surface is within its reliable measuring range. Keep the full-water measurement above the actual maximum water level to avoid overflow.
+
+The checking threshold and other distance-related logic may also need adjustment if you change the tank design.
+
+You may need to change the TDS calibration according to your sensor as well. The 500 ppm value is a project decision threshold, not a guarantee of drinking-water safety.
 
 ---
 
