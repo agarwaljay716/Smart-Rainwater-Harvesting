@@ -1,0 +1,1170 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 9 0 R 12 0 R 15 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 6028
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.4 .466667 .517647 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Smart Rainwater Harvesting & Reuse System) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 767.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (1. Abstract) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 675.7008 cm
+q
+BT 1 0 0 1 0 74.8 Tm -0.026778 Tw 14 TL /F1 9.2 Tf 0 0 0 rg (The Smart Rainwater Harvesting & Reuse System is an IoT-based prototype designed to collect rainwater, monitor the) Tj T* 0 Tw -0.022066 Tw (water level in a storage tank, and make a basic water-quality decision using a Total Dissolved Solids \(TDS\) sensor. An) Tj T* 0 Tw (ESP32 microcontroller reads the sensors and controls a water pump and a drain valve mechanism. When the tank) Tj T* (reaches a configured checking level, the system checks the TDS reading. Water within the selected threshold is) Tj T* (directed for reuse, while water above the threshold is drained. The system also provides local monitoring and optional) Tj T* (cloud monitoring through a web interface and Blynk.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 643.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (2. Introduction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 579.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46.8 Tm /F1 9.2 Tf 14 TL (Rainwater harvesting helps reduce dependence on other water sources by collecting and storing rainwater for suitable) Tj T* (non-drinking uses. However, a basic storage tank may require someone to check its level and decide what to do with) Tj T* (the stored water. This prototype explores how a microcontroller, sensors, and actuators can automate parts of that) Tj T* (process.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 545.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.8 Tm /F1 9.2 Tf 14 TL (The project is an educational demonstration. Its TDS reading is only a simple water-quality indicator and does not) Tj T* (prove that water is safe to drink or use.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 513.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (3. Problem Statement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 463.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.8 Tm /F1 9.2 Tf 14 TL (Manual monitoring of a rainwater tank can be inconvenient. Water may remain in the tank without being checked, and) Tj T* (the user may not know when the tank is full or when the stored water should be separated for reuse or drainage. The) Tj T* (project aims to demonstrate automatic level monitoring and a threshold-based decision process.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 431.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (4. Objectives) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 409.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Measure the water level in a storage tank using an ultrasonic sensor.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 389.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Read a TDS sensor value as a basic indicator of dissolved solids.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 369.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Automatically control a pump and a drain mechanism according to the programmed logic.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 349.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Display important readings and system states on an OLED display.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 329.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Provide local webpage monitoring and optional Blynk monitoring/control.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 309.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Allow tank-distance calibration by changing the configured sensor distance values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 277.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (5. Components and Their Functions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.37008 85.70079 cm
+q
+.090196 .290196 .431373 rg
+n 0 184 436.5354 -23 re f*
+1 1 1 rg
+n 0 161 436.5354 -23 re f*
+.952941 .968627 .976471 rg
+n 0 138 436.5354 -23 re f*
+1 1 1 rg
+n 0 115 436.5354 -23 re f*
+.952941 .968627 .976471 rg
+n 0 92 436.5354 -23 re f*
+1 1 1 rg
+n 0 69 436.5354 -23 re f*
+.952941 .968627 .976471 rg
+n 0 46 436.5354 -23 re f*
+1 1 1 rg
+n 0 23 436.5354 -23 re f*
+1 1 1 rg
+BT /F2 8.2 Tf 11 TL ET
+BT 1 0 0 1 6 169.8 Tm (Component) Tj T* ET
+BT 1 0 0 1 153.4016 169.8 Tm (Function) Tj T* ET
+0 0 0 rg
+BT /F1 8.2 Tf 11 TL ET
+BT 1 0 0 1 6 146.8 Tm (ESP32) Tj T* ET
+BT 1 0 0 1 153.4016 146.8 Tm (Reads sensors, runs the control logic, and provides Wi-Fi connectivity.) Tj T* ET
+BT 1 0 0 1 6 123.8 Tm (HC-SR04 ultrasonic sensor) Tj T* ET
+BT 1 0 0 1 153.4016 123.8 Tm (Measures the distance from the sensor to the water surface.) Tj T* ET
+BT 1 0 0 1 6 100.8 Tm (TDS sensor) Tj T* ET
+BT 1 0 0 1 153.4016 100.8 Tm (Provides an approximate TDS-related reading for threshold comparison.) Tj T* ET
+BT 1 0 0 1 6 77.8 Tm (5V DC water pump + relay) Tj T* ET
+BT 1 0 0 1 153.4016 77.8 Tm (Moves water when the reuse condition is met.) Tj T* ET
+BT 1 0 0 1 6 54.8 Tm (Servo motor) Tj T* ET
+BT 1 0 0 1 153.4016 54.8 Tm (Opens or closes the drain mechanism.) Tj T* ET
+BT 1 0 0 1 6 31.8 Tm (OLED display) Tj T* ET
+BT 1 0 0 1 153.4016 31.8 Tm (Shows level, TDS, and system status.) Tj T* ET
+BT 1 0 0 1 6 8.8 Tm (Buzzer and LEDs) Tj T* ET
+BT 1 0 0 1 153.4016 8.8 Tm (Provide basic sound and visual status indications.) Tj T* ET
+q
+1 J
+1 j
+.717647 .768627 .8 RG
+.4 w
+n 0 184 m 436.5354 184 l S
+n 0 0 m 436.5354 0 l S
+n 0 0 m 0 184 l S
+n 436.5354 0 m 436.5354 184 l S
+n 0 161 m 436.5354 161 l S
+n 0 138 m 436.5354 138 l S
+n 0 115 m 436.5354 115 l S
+n 0 92 m 436.5354 92 l S
+n 0 69 m 436.5354 69 l S
+n 0 46 m 436.5354 46 l S
+n 0 23 m 436.5354 23 l S
+n 147.4016 0 m 147.4016 184 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+524.4094 18.4252 28.34646 15.59055 re
+f*
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.4 0.466667 0.517647 rg
+BT
+1 0 0 1 518.9 28.34646 Tm
+(Page 1) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 11 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 6261
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.4 .466667 .517647 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Smart Rainwater Harvesting & Reuse System) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 767.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (6. Hardware Connections) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 731.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.8 Tm /F1 9.2 Tf 14 TL (The following table records the pin configuration used in the project sketch. Confirm it against the final uploaded code) Tj T* (before wiring or submitting the report.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.37008 483.7008 cm
+q
+.090196 .290196 .431373 rg
+n 0 242 436.5354 -22 re f*
+1 1 1 rg
+n 0 220 436.5354 -22 re f*
+.952941 .968627 .976471 rg
+n 0 198 436.5354 -22 re f*
+1 1 1 rg
+n 0 176 436.5354 -22 re f*
+.952941 .968627 .976471 rg
+n 0 154 436.5354 -22 re f*
+1 1 1 rg
+n 0 132 436.5354 -22 re f*
+.952941 .968627 .976471 rg
+n 0 110 436.5354 -22 re f*
+1 1 1 rg
+n 0 88 436.5354 -22 re f*
+.952941 .968627 .976471 rg
+n 0 66 436.5354 -22 re f*
+1 1 1 rg
+n 0 44 436.5354 -22 re f*
+.952941 .968627 .976471 rg
+n 0 22 436.5354 -22 re f*
+1 1 1 rg
+BT /F2 8.2 Tf 12 TL ET
+BT 1 0 0 1 6 228.8 Tm (Module / Signal) Tj T* ET
+BT 1 0 0 1 153.4016 228.8 Tm (ESP32 connection) Tj T* ET
+0 0 0 rg
+BT /F1 8.2 Tf 12 TL ET
+BT 1 0 0 1 6 206.8 Tm (OLED SDA) Tj T* ET
+BT 1 0 0 1 153.4016 206.8 Tm (GPIO 21) Tj T* ET
+BT 1 0 0 1 6 184.8 Tm (OLED SCL) Tj T* ET
+BT 1 0 0 1 153.4016 184.8 Tm (GPIO 22) Tj T* ET
+BT 1 0 0 1 6 162.8 Tm (HC-SR04 TRIG) Tj T* ET
+BT 1 0 0 1 153.4016 162.8 Tm (GPIO 5) Tj T* ET
+BT 1 0 0 1 6 140.8 Tm (HC-SR04 ECHO) Tj T* ET
+BT 1 0 0 1 153.4016 140.8 Tm (GPIO 18 \(use a voltage divider to protect the ESP32 input\)) Tj T* ET
+BT 1 0 0 1 6 118.8 Tm (TDS analog output) Tj T* ET
+BT 1 0 0 1 153.4016 118.8 Tm (GPIO 35) Tj T* ET
+BT 1 0 0 1 6 96.8 Tm (Pump relay control) Tj T* ET
+BT 1 0 0 1 153.4016 96.8 Tm (GPIO 33) Tj T* ET
+BT 1 0 0 1 6 74.8 Tm (Drain servo signal) Tj T* ET
+BT 1 0 0 1 153.4016 74.8 Tm (GPIO 13) Tj T* ET
+BT 1 0 0 1 6 52.8 Tm (Buzzer) Tj T* ET
+BT 1 0 0 1 153.4016 52.8 Tm (GPIO 25) Tj T* ET
+BT 1 0 0 1 6 30.8 Tm (Red LED) Tj T* ET
+BT 1 0 0 1 153.4016 30.8 Tm (GPIO 2) Tj T* ET
+BT 1 0 0 1 6 8.8 Tm (Green LED) Tj T* ET
+BT 1 0 0 1 153.4016 8.8 Tm (GPIO 4) Tj T* ET
+q
+1 J
+1 j
+.717647 .768627 .8 RG
+.4 w
+n 0 242 m 436.5354 242 l S
+n 0 0 m 436.5354 0 l S
+n 0 0 m 0 242 l S
+n 436.5354 0 m 436.5354 242 l S
+n 0 220 m 436.5354 220 l S
+n 0 198 m 436.5354 198 l S
+n 0 176 m 436.5354 176 l S
+n 0 154 m 436.5354 154 l S
+n 0 132 m 436.5354 132 l S
+n 0 110 m 436.5354 110 l S
+n 0 88 m 436.5354 88 l S
+n 0 66 m 436.5354 66 l S
+n 0 44 m 436.5354 44 l S
+n 0 22 m 436.5354 22 l S
+n 147.4016 0 m 147.4016 242 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 451.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (7. Power and Safety Notes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 429.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Use a suitable external supply for the pump and servo; do not draw motor power directly from an ESP32 GPIO pin.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 409.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Connect grounds appropriately between the ESP32 and external supply when required by the circuit.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 389.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  The HC-SR04 Echo signal can be 5V. Use a voltage divider or level shifter before connecting it to an ESP32 input.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 369.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Keep water away from exposed electronics and use insulated, secure connections.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 349.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Do not run the pump dry. Test the relay and pump with a safe water setup.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 329.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Check the relay module's trigger polarity. In the current project configuration, the relay is intended to be active-low.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 297.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (8. Working Principle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 247.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.8 Tm /F1 9.2 Tf 14 TL (The ultrasonic sensor measures the distance between the sensor and the water surface. The ESP32 converts this) Tj T* (distance into an estimated water level using the configured empty and full distances. When the configured checking) Tj T* (level is reached, the controller reads the TDS sensor and compares the result with the selected threshold.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 227.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (FILLING:) Tj /F1 9.2 Tf ( The system monitors the tank while the pump is off and the drain is closed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 207.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (CHECKING:) Tj /F1 9.2 Tf ( At the configured checking level, the system evaluates the TDS reading.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 173.7008 cm
+q
+BT 1 0 0 1 0 18.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (REUSING:) Tj /F1 9.2 Tf ( If the reading is within the selected limit, the drain stays closed and the pump is activated according to the) Tj T* (program's reuse logic.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 153.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (DRAINING:) Tj /F1 9.2 Tf ( If the reading is above the selected limit, the pump stays off and the servo opens the drain mechanism.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 119.7008 cm
+q
+BT 1 0 0 1 0 18.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (EMPTY_LOCK:) Tj /F1 9.2 Tf ( After the tank is considered empty, both actuators are turned off while the system waits for the next) Tj T* (cycle.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 85.70079 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.8 Tm /F1 9.2 Tf 14 TL (The exact transition conditions should be checked against the final source code, because the project may be updated) Tj T* (during testing.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+524.4094 18.4252 28.34646 15.59055 re
+f*
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.4 0.466667 0.517647 rg
+BT
+1 0 0 1 518.9 28.34646 Tm
+(Page 2) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 14 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 6667
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.4 .466667 .517647 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Smart Rainwater Harvesting & Reuse System) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 767.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (9. Calibration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 745.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.8 Tm /F1 9.2 Tf 14 TL (The current reference values recorded for the prototype are:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 725.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F2 9.2 Tf (EMPTY_DISTANCE:) Tj /F1 9.2 Tf ( 10.5 cm) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 705.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F2 9.2 Tf (FULL_DISTANCE:) Tj /F1 9.2 Tf ( 2.0 cm) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 685.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F2 9.2 Tf (TDS_LIMIT:) Tj /F1 9.2 Tf ( 500 ppm) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 665.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F2 9.2 Tf (Checking level:) Tj /F1 9.2 Tf ( approximately 90% in the documented configuration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 603.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46.8 Tm /F1 9.2 Tf 14 TL -0.023031 Tw (To use a tank of a different height, measure the distance from the ultrasonic sensor to the water surface when the tank) Tj T* 0 Tw (is empty and when it reaches the maximum safe full level. Update the EMPTY_DISTANCE and FULL_DISTANCE) Tj T* (constants in the sketch. Also review any separate distance thresholds used by the program. Keep the sensor securely) Tj T* (mounted and make sure the full-level distance leaves enough clearance to prevent water from reaching the sensor.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 569.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.8 Tm /F1 9.2 Tf 14 TL (The TDS sensor should be calibrated according to its manufacturer's instructions. A threshold comparison is not a) Tj T* (complete water-safety test.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 537.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (10. Software and IoT Monitoring) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 487.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.8 Tm /F1 9.2 Tf 14 TL (The ESP32 sketch handles sensor readings, state transitions, actuator control, and display updates. A local webpage) Tj T* (can be accessed through the ESP32 access point, commonly at 192.168.4.1 when configured that way. The project) Tj T* (can also send selected values to Blynk Cloud.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 439.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.8 Tm /F1 9.2 Tf 14 TL (Documented Blynk virtual pins: V0 water level, V1 distance, V2 TDS, V3 pump status, V4 drain status, V5 mode, V6) Tj T* (state, V7 quality, V9 mode control, V10 pump control, and V11 drain control. Confirm these assignments against the) Tj T* (final sketch.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 405.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.8 Tm /F1 9.2 Tf 14 TL (Never publish personal Wi-Fi passwords, Blynk authentication tokens, or other credentials in a public GitHub) Tj T* (repository. Store credentials privately or use a separate example configuration file with placeholders.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 373.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (11. Implementation Procedure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 351.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Assemble the ESP32, sensors, display, relay, pump, servo, buzzer, and LEDs according to the circuit.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 331.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Check all power connections and voltage levels before switching on the circuit.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 311.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Upload the ESP32 sketch using the Arduino IDE or the configured development environment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 291.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Open the serial monitor and confirm that sensor readings are sensible.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 271.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Test the ultrasonic sensor at empty, partly filled, and near-full levels.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 251.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Test the TDS reading and compare it with the configured threshold.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 231.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Test the relay and pump separately, then test the servo drain mechanism.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 211.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Run a complete automatic cycle and record the actual observations in the results section.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 191.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Verify local webpage and Blynk functions if they are enabled in the final build.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 159.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (12. Testing and Results) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 137.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.8 Tm /F1 9.2 Tf 14 TL (Complete this table after testing the physical prototype. Do not enter expected values as measured results.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.37008 65.70079 cm
+q
+.090196 .290196 .431373 rg
+n 0 66 436.5354 -22 re f*
+1 1 1 rg
+n 0 44 436.5354 -22 re f*
+.952941 .968627 .976471 rg
+n 0 22 436.5354 -22 re f*
+1 1 1 rg
+BT /F2 7.7 Tf 10 TL ET
+BT 1 0 0 1 5 52.3 Tm (Test) Tj T* ET
+BT 1 0 0 1 107.0472 52.3 Tm (What to observe) Tj T* ET
+BT 1 0 0 1 328.1496 52.3 Tm (Actual result) Tj T* ET
+0 0 0 rg
+BT /F1 7.7 Tf 10 TL ET
+BT 1 0 0 1 5 30.3 Tm (Tank level reading) Tj T* ET
+BT 1 0 0 1 107.0472 30.3 Tm (Displayed distance and estimated level at different water heights.) Tj T* ET
+BT 1 0 0 1 328.1496 30.3 Tm (Fill in after test) Tj T* ET
+BT 1 0 0 1 5 8.3 Tm (TDS below/equal to limit) Tj T* ET
+BT 1 0 0 1 107.0472 8.3 Tm (Whether the reuse decision and pump response match the sketch.) Tj T* ET
+BT 1 0 0 1 328.1496 8.3 Tm (Fill in after test) Tj T* ET
+q
+1 J
+1 j
+.717647 .768627 .8 RG
+.4 w
+n 0 66 m 436.5354 66 l S
+n 0 0 m 0 66 l S
+n 436.5354 0 m 436.5354 66 l S
+n 0 0 m 436.5354 0 l S
+n 0 44 m 436.5354 44 l S
+n 0 22 m 436.5354 22 l S
+n 102.0472 0 m 102.0472 66 l S
+n 323.1496 0 m 323.1496 66 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+524.4094 18.4252 28.34646 15.59055 re
+f*
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.4 0.466667 0.517647 rg
+BT
+1 0 0 1 518.9 28.34646 Tm
+(Page 3) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 17 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 6391
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.4 .466667 .517647 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Smart Rainwater Harvesting & Reuse System) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 79.37008 699.7008 cm
+q
+.090196 .290196 .431373 rg
+n 0 88 436.5354 -22 re f*
+1 1 1 rg
+n 0 66 436.5354 -22 re f*
+.952941 .968627 .976471 rg
+n 0 44 436.5354 -22 re f*
+1 1 1 rg
+n 0 22 436.5354 -22 re f*
+1 1 1 rg
+BT /F2 7.7 Tf 10 TL ET
+BT 1 0 0 1 5 74.3 Tm (Test) Tj T* ET
+BT 1 0 0 1 107.0472 74.3 Tm (What to observe) Tj T* ET
+BT 1 0 0 1 328.1496 74.3 Tm (Actual result) Tj T* ET
+0 0 0 rg
+BT /F1 7.7 Tf 10 TL ET
+BT 1 0 0 1 5 52.3 Tm (TDS above limit) Tj T* ET
+BT 1 0 0 1 107.0472 52.3 Tm (Whether the pump stays off and drain opens as intended.) Tj T* ET
+BT 1 0 0 1 328.1496 52.3 Tm (Fill in after test) Tj T* ET
+BT 1 0 0 1 5 30.3 Tm (Empty detection) Tj T* ET
+BT 1 0 0 1 107.0472 30.3 Tm (Whether actuators switch off safely when the tank is empty.) Tj T* ET
+BT 1 0 0 1 328.1496 30.3 Tm (Fill in after test) Tj T* ET
+BT 1 0 0 1 5 8.3 Tm (Web/Blynk monitoring) Tj T* ET
+BT 1 0 0 1 107.0472 8.3 Tm (Whether values and controls update correctly.) Tj T* ET
+BT 1 0 0 1 328.1496 8.3 Tm (Fill in after test) Tj T* ET
+q
+1 J
+1 j
+.717647 .768627 .8 RG
+.4 w
+n 0 88 m 436.5354 88 l S
+n 0 66 m 0 88 l S
+n 0 0 m 0 66 l S
+n 436.5354 66 m 436.5354 88 l S
+n 436.5354 0 m 436.5354 66 l S
+n 0 0 m 436.5354 0 l S
+n 0 66 m 436.5354 66 l S
+n 102.0472 66 m 102.0472 88 l S
+n 323.1496 66 m 323.1496 88 l S
+n 0 44 m 436.5354 44 l S
+n 0 22 m 436.5354 22 l S
+n 102.0472 0 m 102.0472 66 l S
+n 323.1496 0 m 323.1496 66 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 682.7008 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Attach photographs of the actual prototype and circuit diagram near this section or in an appendix.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 650.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (13. Limitations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 628.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  TDS alone cannot identify all contaminants or certify that water is safe for drinking.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 608.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Sensor readings may vary due to calibration, temperature, installation, and electrical noise.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 574.7008 cm
+q
+BT 1 0 0 1 0 18.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  The prototype demonstrates a small-scale control system and may need stronger enclosures and plumbing for) Tj T* (outdoor use.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 554.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  The automatic decision is based on programmed thresholds and is not a substitute for laboratory water testing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 522.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (14. Future Improvements) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 500.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Add a turbidity sensor and additional water-quality checks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 480.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Add rain detection and improved first-flush filtration.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 460.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Use a weather-resistant enclosure and a larger demonstration tank.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 440.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Add data logging, usage history, and alerts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 420.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Improve calibration and add fault detection for disconnected or invalid sensors.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 388.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (15. Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 310.7008 cm
+q
+BT 1 0 0 1 0 60.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (The Smart Rainwater Harvesting & Reuse System demonstrates how an ESP32 can combine sensing,) Tj T* (decision-making, and actuator control to automate a small rainwater storage process. It monitors tank level, compares) Tj T* -0.060703 Tw (a TDS-related reading with a selected threshold, and controls reuse or drainage actions. The prototype also introduces) Tj T* 0 Tw (IoT monitoring through a local webpage and optional cloud dashboard. Further calibration, testing, and additional) Tj T* (water-quality measurements would be required before using such a system in a real installation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 278.7008 cm
+q
+.090196 .290196 .431373 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (16. Final Submission Checklist) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 256.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Add student, roll number, department, institution, and submission date to the cover page.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 236.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Insert a clear circuit diagram and real photographs of the completed prototype.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 216.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Fill in the testing table using actual observations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 196.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Check that pin numbers, thresholds, and state descriptions match the final sketch.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 176.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Remove all private Wi-Fi and Blynk credentials from files uploaded to GitHub.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 156.7008 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Save the final PDF in the repository's docs folder as project_report.pdf.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 140.7008 cm
+Q
+q
+1 0 0 1 57.02362 112.7008 cm
+q
+BT 1 0 0 1 0 14 Tm 11 TL /F2 8 Tf .333333 .333333 .333333 rg (Important note:) Tj /F1 8 Tf ( This is an educational prototype report. The system's TDS threshold is a basic decision rule and must not be) Tj T* (interpreted as proof of drinking-water safety.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+524.4094 18.4252 28.34646 15.59055 re
+f*
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.4 0.466667 0.517647 rg
+BT
+1 0 0 1 518.9 28.34646 Tm
+(Page 4) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+17 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000133 00000 n 
+0000000182 00000 n 
+0000000425 00000 n 
+0000006505 00000 n 
+0000006612 00000 n 
+0000006719 00000 n 
+0000006831 00000 n 
+0000007076 00000 n 
+0000013390 00000 n 
+0000013498 00000 n 
+0000013744 00000 n 
+0000020464 00000 n 
+0000020572 00000 n 
+0000020818 00000 n 
+0000027262 00000 n 
+trailer
+<<
+/Size 18
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+27370
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [19 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 19 0 R] >> >> >>
+endobj
+18 0 obj
+<< /Length 24276 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‘jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^Æjumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:271dd0b7-4314-447d-8d4e-8ddc5f888e6e   ûjumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    ﬂcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnameegpt-6gversionegpt-6dwhenx2026-12-11T17:36:37.051582ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estartm}flength^‘dnamenjumbf manifestcalgfsha256dhashX l®du”√è^æàt
+≈õ{Gwùõ˘&ü,A\5’∂cpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:7fbb2cb2-cb34-499a-862c-cb6a59a67e20tclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:271dd0b7-4314-447d-8d4e-8ddc5f888e6e/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX ö‹ÊåÃó‰…%\–πâR›∑8¡ˆ™H'º≥*™˚c¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX äV√ì˝àÅëw>ÔªKıØ*‘±s¸⁄¢≈qﬁ8,¡æ”#hdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYä0ÇÜ	*ÜHÜ˜†Çw0Çs10	`ÜHe 0ÅÜ*ÜHÜ˜	†wu0s
++Éø0010	`ÜHe  DívxÛ˚1ÿ(=ÒüπE~ÊïáŒÏj∏O`¡˙4? –tcxÜ20261211173640.960957Z0ÄIK*F|∂–å†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" ÅÄàƒ|ïEÜR'K*íZÎ‡fÜqÍwsd¸¶h∞±Î0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄ··´¿?À{w ’´ /u„«v…Ë∂π˜‹Œæí°óí≠ Zz #Õ€À“m&wèˆü#Í±]»çg )dÇ∞†ùÙühoÀäNÜ∆ﬁå[“ noÎ…ÆAnV„`=6yﬂV´∑RÎÖ$ﬂû©KçíxØ∫=éêE‹ê&MßA‰	Zé¨wˇh≠¢ÒYlBf√Ø¡Î:O«§oŸUFƒ∏Ã†Ô’⁄∫=6fW≤≠‹‘ëPp`‰xÆàç}µŒ†ˆqò5∑¥¬‘üÜ⁄∏‡Ã¬ÌˇxCäÙê3Ëk∞.«‘±ü/÷Õë	Ω∑ñË∆ŸO±“FÌ1N»‘ÀÿU#^›ÿ¶Wç”aä/™l:¨˜®˝8¯¥Ë„=`f‡OÀ£‚PB•*Ï›xJ›ù≥
+OJ¢èT4óÔfΩr?ùÀØ∂f5BÔâD}n!{k+RÈÕ2≤u$≤"z÷ì˙I[uºıNÀr!†ΩŸÍ≥P≤π3ñΩ…$lê≤¶ÒËV^+‡.)ƒat’ìª‰…ÀºerVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261211170722Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261211170722Z†20261218170721Z°"0 0	+020161213170722Z°#0!0	+0¬≤ œx”}{Hã&‹ñÊâ0	*ÜHÜ˜ ÇÅ 	Áƒﬁ°eÙíGˇÎ´âãxMõ»≤t?˝™˝«‘÷ÌG;‡Â¬A?#Wâ™ΩÊﬂ«°”iúø€Æ¥UÚä¬§ô‹û*D£.p“Òe‚Kù”RÑoìROÁY%§Áf
+,∆MUÁî¬cZ˙ª€ß2jÉfn‘5Í»Ê«g7.hπï¬5∏=æ=`0Õ˙:≠øbtâQ){—µ W>êa*∆∫-#E {§”Ü}√±æ îüÓ¿uî_MWK;kúUE√ﬂ∞æB ŸøP'•CF’&äÿ/àÌ<*∆j&ÇM ” §»JÍ^Ë≤±l0	—≠dˆëíúG]ûÉ»‡èÊÍuπ»0Ê¥Bñ_Õß\Ë/µÍÚíÔïØ‰kø¿éƒ0©‹ºX©·+¡5a‡ò)*‡œÏF–>,^j`´©«àÁå¡·‡ïäÄ=Ã6°œor1ñ˚32Ü^DPT‘F9F≤hE†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&v                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ˆY Ä,Œ†;Îÿ\Ä˚≤`Óßu©^Z0X≤ùe]„≠Ï†€üö]†ê6Ï∏»ÊÜv’ÇﬂÜ)‘Iﬁ$Ä÷+ ê/æCµ'ÿyŸ¸]óã‡0Ê◊Ÿ5ÖX÷ujU˜Œi«€h	NNVtU ˆÖ8‘1hìÕ“•æ2≈ZŸ«uåÎ–a—¶˚ìãF÷@¯∆“õ≤™ˇ	Ÿ]⁄\π°çÇÊJ€Sú>)°Ë~Ì†‹˙©’‰Àﬂ6≠‡ã˜# j˙„öG¯{"°!N©æH¸ÑÔ]q„*V[ põ+<◊E´∆Iƒv}}Œ¬áƒjtTÃÔNb~sgOÇ=XÔK∑bÒ.@%C@…
+endstream
+endobj
+19 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 18 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000027809 00001 n 
+18 2
+0000027944 00000 n 
+0000052323 00000 n 
+trailer
+<< /Size 20 /Root 3 1 R /Prev 27370 >>
+startxref
+52519
+%%EOF
