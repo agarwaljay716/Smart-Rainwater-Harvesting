@@ -446,34 +446,8 @@ Always disconnect power before changing hardware connections.
 
 ---
 
-## 📂 12. Project Folder Structure
 
-A simple repository structure can look like this:
-
-```text
-Smart-Rainwater-Harvesting/
-│
-├── Smart_Rainwater_Harvesting.ino
-│
-├── README.md
-│
-├── circuit_diagram/
-│   └── connections.png
-│
-├── images/
-│   ├── prototype.jpg
-│   ├── esp32_setup.jpg
-│   └── final_project.jpg
-│
-└── docs/
-    └── project_report.pdf
-```
-
-Add the images and documents as you create them.
-
----
-
-## 🎯 13. Learning Outcomes
+## 🎯 12. Learning Outcomes
 
 By building this project, beginners can learn:
 
@@ -491,7 +465,7 @@ By building this project, beginners can learn:
 
 ---
 
-## 🔮 14. Future Improvements
+## 🔮 13. Future Improvements
 
 Some possible improvements include:
 
@@ -507,7 +481,7 @@ Some possible improvements include:
 
 ---
 
-## 📜 15. Disclaimer
+## 📜 14. Disclaimer
 
 This is an educational prototype created to demonstrate rainwater collection, water-level monitoring, basic TDS-based decisions, automation, and IoT.
 
