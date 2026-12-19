@@ -1,83 +1,179 @@
-# 🌧️ Smart Rainwater Harvesting and Reuse System
+# 🌧️ Smart Rainwater Harvesting & Reuse System
 
-An ESP32-based IoT project that collects rainwater, monitors its level and dissolved-solids reading, and automatically decides whether to reuse or drain the stored water.
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-ESP32-blue?style=for-the-badge&logo=espressif" />
+  <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus" />
+  <img src="https://img.shields.io/badge/IDE-Arduino-00979D?style=for-the-badge&logo=arduino" />
+  <img src="https://img.shields.io/badge/IoT-Blynk-23C48E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Working%20Prototype-success?style=for-the-badge" />
+</p>
 
-This project is designed for beginners who want to learn about Arduino, ESP32, sensors, automation, and IoT.
+<p align="center">
+  An ESP32-based IoT system that collects rainwater, monitors water levels, checks TDS readings, and automatically decides whether to reuse or drain the stored water.
+</p>
 
----
-
-## 📌 1. Project Overview
-
-Water is one of our most important natural resources. A lot of rainwater gets wasted because it is not collected or stored properly.
-
-This project aims to collect rainwater, monitor its level, check its TDS reading, and control its reuse automatically.
-
-The system uses an ESP32 as its main controller.
-
-### How does it work?
-
-1. Rainwater is collected and stored in a tank.
-2. An ultrasonic sensor measures the water level.
-3. A TDS sensor measures the dissolved-solids reading.
-4. When the tank reaches the checking level, the ESP32 checks the TDS value.
-5. If the TDS reading is below the selected limit, the pump starts and sends water for reuse.
-6. If the TDS reading is above the selected limit, the pump remains OFF and a servo motor opens the drain.
-7. When the tank becomes empty, the system resets and waits for the next collection cycle.
-
-The system also includes an OLED display, a local webpage, and Blynk IoT monitoring.
+<p align="center">
+  <img src="images/project_img.jpeg" width="75%" alt="Smart Rainwater Harvesting Project" />
+</p>
 
 ---
 
-## ✨ 2. Features
+## 📑 Table of Contents
 
-- Automatic water-level monitoring.
-- TDS-based water quality checking.
-- Automatic pump control using a relay.
-- Automatic drain control using a servo motor.
-- OLED display for live sensor information.
-- Red and green LED status indicators.
-- Buzzer alerts.
-- Local webpage for monitoring and manual control.
-- Blynk IoT monitoring and control.
-- Automatic and manual operating modes.
-- Adjustable tank-distance calibration.
+- [🌟 Overview](#-overview)
+- [✨ Features](#-features)
+- [📸 Project Gallery](#-project-gallery)
+- [🏗️ Repository Structure](#️-repository-structure)
+- [🧰 Hardware Components](#-hardware-components)
+- [🔌 Circuit Connections](#-circuit-connections)
+- [⚙️ Working Principle](#️-working-principle)
+- [🔄 System Flowcharts](#-system-flowcharts)
+- [🧠 State Machine](#-state-machine)
+- [💻 Software Requirements](#-software-requirements)
+- [🚀 Installation & Setup](#-installation--setup)
+- [📱 Local Web Dashboard](#-local-web-dashboard)
+- [☁️ Blynk IoT Integration](#️-blynk-iot-integration)
+- [📊 Calibration & Configuration](#-calibration--configuration)
+- [🧪 Troubleshooting](#-troubleshooting)
+- [🎯 Learning Outcomes](#-learning-outcomes)
+- [🔮 Future Improvements](#-future-improvements)
+- [⚠️ Safety & Disclaimer](#️-safety--disclaimer)
+- [📜 License](#-license)
 
 ---
 
-## 🧰 3. Components Required
+## 🌟 Overview
+
+Water conservation is becoming increasingly important. Rainwater harvesting provides a practical way to collect and reuse rainwater instead of allowing it to go to waste.
+
+The **Smart Rainwater Harvesting & Reuse System** is an IoT-based prototype developed using an ESP32 microcontroller.
+
+It monitors the stored water level using an ultrasonic sensor and evaluates the water's Total Dissolved Solids (TDS) reading.
+
+Based on the measured TDS value, the system automatically decides whether the stored water should be sent for reuse or drained.
+
+The project also provides:
+
+- 📟 OLED display for real-time monitoring.
+- 🌐 Local web dashboard for monitoring and control.
+- ☁️ Blynk IoT integration for remote monitoring.
+- 🤖 Automatic and manual operating modes.
+- 🚨 LED and buzzer alerts.
+
+The goal is to demonstrate how embedded systems, sensors, automation and IoT can work together to support water conservation.
+
+## ✨ Features
+
+| Feature | Description |
+|---|---|
+| 💧 Water Level Monitoring | Measures water level using an ultrasonic sensor. |
+| 🧪 TDS Monitoring | Measures dissolved-solids readings in stored water. |
+| 🤖 Automatic Decision Making | Selects reuse or drainage based on the TDS threshold. |
+| 🚰 Pump Automation | Controls the water pump using a relay. |
+| 🔄 Automatic Drainage | Controls a drain gate using a servo motor. |
+| 📟 OLED Display | Displays live sensor readings and system status. |
+| 🌐 Local Web Dashboard | Provides browser-based monitoring and manual controls. |
+| ☁️ Blynk Integration | Enables IoT monitoring and control. |
+| 🔴🟢 LED Indicators | Indicates drainage and reuse states. |
+| 🔔 Buzzer Alerts | Provides audible notifications. |
+| 🎛️ Dual Operating Modes | Supports automatic and manual operation. |
+| ⚙️ Adjustable Calibration | Allows configuration for different tank dimensions. |
+
+## 📸 Project Gallery
+
+### 🖥️ OLED Display
+
+<p align="center">
+  <img src="images/display_img.jpeg" width="70%" alt="OLED Display" />
+</p>
+
+Displays important system information, including water level, distance, TDS reading, pump status, drain status and operating state.
+
+### 🔌 ESP32 Hardware Setup
+
+<p align="center">
+  <img src="images/esp32_setup.jpg" width="70%" alt="ESP32 Hardware Setup" />
+</p>
+
+The ESP32 acts as the central controller, collecting sensor readings and controlling the connected hardware.
+
+### 🌧️ Complete Project
+
+<p align="center">
+  <img src="images/project_img.jpeg" width="70%" alt="Complete Rainwater Harvesting Project" />
+</p>
+
+---
+
+## 🏗️ Repository Structure
+
+The repository is organized into separate folders for source code, documentation and project images.
+
+```text
+Smart-Rainwater-Harvesting/
+│
+├── docs/
+│   └── project_report.pdf
+│
+├── images/
+│   ├── display_img.jpeg
+│   ├── esp32_setup.jpg
+│   └── project_img.jpeg
+│
+├── Smart_Rainwater_Harvesting.ino
+├── LICENSE
+└── README.md
+```
+
+### 📂 Folder Description
+
+| File / Folder | Purpose |
+|---|---|
+| `docs/` | Contains project documentation and report. |
+| `project_report.pdf` | Detailed project report. |
+| `images/` | Contains project photographs and display images. |
+| `display_img.jpeg` | OLED display photograph. |
+| `esp32_setup.jpg` | ESP32 hardware setup photograph. |
+| `project_img.jpeg` | Complete project photograph. |
+| `Smart_Rainwater_Harvesting.ino` | Main Arduino source code. |
+| `LICENSE` | Project licensing information. |
+| `README.md` | Main project documentation. |
+
+📄 **[View Project Report](docs/project_report.pdf)**
+
+---
+
+## 🧰 Hardware Components
 
 | Component | Quantity | Purpose |
 |---|---:|---|
-| ESP32 Development Board | 1 | Main controller |
-| HC-SR04 Ultrasonic Sensor | 1 | Measures water level |
-| TDS Sensor Module | 1 | Measures dissolved solids |
-| 5V DC Water Pump | 1 | Pumps water for reuse |
-| 5V Relay Module | 1 | Controls the pump |
-| Servo Motor | 1 | Opens and closes the drain |
-| SSD1306 OLED Display (128x64) | 1 | Displays system information |
-| Buzzer | 1 | Gives alerts |
-| Red LED | 1 | Indicates draining |
-| Green LED | 1 | Indicates reuse |
-| Resistors | As required | LED current limiting and voltage divider |
-| External Power Supply | As required | Powers the pump and servo |
-| Jumper Wires | As required | Connections |
-| Breadboard | 1 | Prototyping |
-| Water Tank and Pipes | As required | Water collection and movement |
-
-You will also need a suitable rainwater collection arrangement and a basic filtration arrangement if your physical setup includes one.
+| ESP32 Development Board | 1 | Main microcontroller |
+| HC-SR04 Ultrasonic Sensor | 1 | Water-level measurement |
+| TDS Sensor Module | 1 | Dissolved-solids measurement |
+| 5V DC Water Pump | 1 | Water reuse mechanism |
+| 5V Relay Module | 1 | Pump switching |
+| Servo Motor | 1 | Drain gate control |
+| SSD1306 OLED (128×64) | 1 | System information display |
+| Buzzer | 1 | Audible alerts |
+| Red LED | 1 | Drainage indicator |
+| Green LED | 1 | Reuse indicator |
+| Resistors | As required | Circuit protection |
+| External Power Supply | As required | Pump and servo power |
+| Breadboard & Jumper Wires | As required | Circuit connections |
+| Water Tank & Pipes | As required | Water collection and movement |
 
 ---
 
-## 🔌 4. ESP32 Pin Connections
+## 🔌 Circuit Connections
 
-Follow this table carefully while connecting your components.
+The following table shows the ESP32 GPIO assignments used in the project.
 
-| Component | Component Pin | ESP32 Pin |
+| Component | Component Pin | ESP32 GPIO |
 |---|---|---|
 | OLED | SDA | GPIO 21 |
 | OLED | SCL | GPIO 22 |
-| HC-SR04 | TRIG | GPIO 5 |
-| HC-SR04 | ECHO | GPIO 18 |
+| Ultrasonic Sensor | TRIG | GPIO 5 |
+| Ultrasonic Sensor | ECHO | GPIO 18 |
 | TDS Sensor | Analog Output | GPIO 35 |
 | Relay Module | IN | GPIO 33 |
 | Servo Motor | Signal | GPIO 13 |
@@ -85,115 +181,245 @@ Follow this table carefully while connecting your components.
 | Red LED | Anode | GPIO 2 |
 | Green LED | Anode | GPIO 4 |
 
-### OLED Connections
-
+### 📟 OLED Display
 - VCC → Suitable module supply
 - GND → ESP32 GND
 - SDA → GPIO 21
 - SCL → GPIO 22
+- I2C Address: `0x3C`
 
-OLED I2C address: `0x3C`
-
-### Ultrasonic Sensor Connections
-
+### 📡 Ultrasonic Sensor
 - VCC → 5V
 - GND → GND
 - TRIG → GPIO 5
-- ECHO → GPIO 18 through a voltage divider
+- ECHO → GPIO 18 through a voltage divider.
 
-**Important:** The HC-SR04 ECHO pin can output 5V. ESP32 GPIO pins are not 5V tolerant. Use a suitable voltage divider before connecting ECHO to GPIO 18.
+⚠️ The HC-SR04 ECHO output can be 5V. Use a suitable voltage divider because ESP32 GPIO pins are not 5V tolerant.
 
-### TDS Sensor Connections
-
-- VCC → According to your TDS module's specifications
+### 🧪 TDS Sensor
+- VCC → According to module specifications
 - GND → Common GND
 - Analog Output → GPIO 35
 
-Make sure the analog output voltage never exceeds the ESP32 ADC input limit.
+Ensure that the analog output voltage stays within the ESP32 ADC input limit.
 
-### Relay and Pump Connections
+### 🚰 Relay and Water Pump
 
-Relay control side:
+**Relay control:**
+- VCC → Suitable 5V supply
+- GND → Common GND
+- IN → GPIO 33
 
-- Relay VCC → Suitable 5V supply
-- Relay GND → Common GND
-- Relay IN → GPIO 33
-
-Pump side:
-
+**Pump connections:**
 - External supply positive → Relay COM
 - Relay NO → Pump positive
 - Pump negative → External supply negative
 
-The relay used in this project is configured as active LOW:
+Relay logic:
 
-- LOW = Pump ON
-- HIGH = Pump OFF
+- `LOW` = Pump ON
+- `HIGH` = Pump OFF
 
-### Servo Connections
-
-- Servo signal → GPIO 13
-- Servo VCC → Suitable external 5V supply
-- Servo GND → Common GND
+### 🔄 Servo Motor
+- Signal → GPIO 13
+- VCC → Suitable external 5V supply
+- GND → Common GND
 
 Servo positions:
 
-- 0° = Drain closed
-- 90° = Drain open
+- `0°` = Drain CLOSED
+- `90°` = Drain OPEN
 
-### LED Connections
+### 🔴🟢 LEDs
+- Red LED anode → GPIO 2 through resistor.
+- Green LED anode → GPIO 4 through resistor.
+- Both cathodes → GND.
 
-- Red LED anode → GPIO 2 through a resistor
-- Green LED anode → GPIO 4 through a resistor
-- Both LED cathodes → GND
-
-### Buzzer Connections
-
+### 🔔 Buzzer
 - Positive / Signal → GPIO 25
 - Negative → GND
 
 ---
 
-## ⚡ 5. Important Power and Safety Instructions
+## ⚙️ Working Principle
 
-Please read this section before powering the circuit.
+The system operates through a sequence of monitoring, checking and automatic water management.
 
-1. Do not power the water pump directly from an ESP32 GPIO pin.
-2. Use a suitable external power supply for the pump.
-3. Use a suitable external supply for the servo.
-4. Connect the ESP32 GND and external supply GND together where required by the circuit.
-5. Never connect a 5V HC-SR04 ECHO signal directly to an ESP32 GPIO.
-6. Keep water away from exposed electronics and electrical connections.
-7. Test the relay before connecting the pump.
-8. Do not allow the pump to run dry.
-9. Check the voltage and current requirements of every module before connecting it.
+1. Rainwater is collected in the storage tank.
+2. The ultrasonic sensor continuously measures the distance between the sensor and the water surface.
+3. The ESP32 calculates the approximate water level percentage.
+4. When the water level reaches the configured checking threshold, the system enters the checking state.
+5. The TDS sensor reading is evaluated against the configured limit.
+6. If TDS is at or below 500 ppm, the system enters REUSING mode.
+7. If TDS is above 500 ppm, the system enters DRAINING mode.
+8. After the tank becomes empty, the system enters EMPTY_LOCK and waits for another collection cycle.
 
-**Safety note:** This is an educational water-monitoring and reuse prototype. A TDS reading alone cannot confirm that water is safe to drink.
+The OLED, local webpage and Blynk dashboard provide system information.
 
 ---
 
-## 💻 6. Software Requirements
+## 🔄 System Flowcharts
 
-Install the following software:
+The following flowcharts explain the complete workflow of the project.
 
-| Software | Purpose |
+### 1️⃣ Overall System Workflow
+
+```mermaid
+flowchart TD
+    A([START]) --> B[Initialize ESP32]
+    B --> C[Initialize Sensors and Actuators]
+    C --> D[Initialize OLED and Connectivity]
+    D --> E[Read Ultrasonic Sensor]
+    E --> F[Calculate Water Level]
+    F --> G[Update OLED and Dashboards]
+    G --> H{Automatic Mode?}
+
+    H -->|Yes| I[Execute Automatic State Machine]
+    H -->|No| J[Wait for Manual Commands]
+
+    I --> K[Control Pump / Drain]
+    J --> L[Apply Valid Manual Commands]
+
+    K --> M[Update LEDs and Buzzer]
+    L --> M
+    M --> E
+```
+
+### 2️⃣ Automatic Water Management Workflow
+
+```mermaid
+flowchart TD
+    A([START]) --> B[Monitor Water Level]
+    B --> C{Water Level >= 90%?}
+
+    C -->|No| B
+    C -->|Yes| D[Enter CHECKING State]
+
+    D --> E[Read TDS Sensor]
+    E --> F{TDS <= 500 ppm?}
+
+    F -->|Yes| G[Enter REUSING State]
+    F -->|No| H[Enter DRAINING State]
+
+    G --> I[Turn Pump ON]
+    I --> J[Monitor Water Level]
+    J --> K{Tank Empty?}
+
+    K -->|No| J
+    K -->|Yes| L[Turn Pump OFF]
+
+    H --> M[Keep Pump OFF]
+    M --> N[Open Drain Using Servo]
+    N --> O[Monitor Water Level]
+    O --> P{Tank Empty?}
+
+    P -->|No| O
+    P -->|Yes| Q[Close Drain]
+
+    L --> R[Enter EMPTY_LOCK]
+    Q --> R
+
+    R --> S{New Collection Reached 90%?}
+    S -->|No| R
+    S -->|Yes| D
+```
+
+### 3️⃣ Water Quality Decision Workflow
+
+```mermaid
+flowchart TD
+    A([Water Reaches Checking Level]) --> B[Read TDS Sensor]
+    B --> C[Evaluate TDS Reading]
+    C --> D{TDS <= 500 ppm?}
+
+    D -->|Yes| E[Water Meets Project TDS Threshold]
+    E --> F[Activate Reuse Mode]
+    F --> G[Start Water Pump]
+    G --> H[Green LED ON]
+
+    D -->|No| I[Water Exceeds Project TDS Threshold]
+    I --> J[Activate Drain Mode]
+    J --> K[Keep Pump OFF]
+    K --> L[Open Drain Gate]
+    L --> M[Red LED ON]
+```
+
+### 4️⃣ Monitoring and Control Workflow
+
+```mermaid
+flowchart TD
+    A([ESP32 Starts]) --> B[Read Sensor Data]
+    B --> C[Update OLED Display]
+    C --> D[Update Local Web Dashboard]
+    D --> E[Update Blynk IoT]
+
+    E --> F{Operating Mode}
+
+    F -->|AUTO| G[Automatic Control]
+    F -->|MANUAL| H[Check Manual Commands]
+
+    H --> I{Valid Command Received?}
+    I -->|Yes| J[Execute Allowed Action]
+    I -->|No| H
+
+    G --> K[Update System Status]
+    J --> K
+    K --> B
+```
+
+---
+
+## 🧠 State Machine
+
+The project uses five primary operating states.
+
+| State | Description |
 |---|---|
-| Arduino IDE | Writing and uploading ESP32 code |
-| VS Code | Editing and managing project files |
+| 🟡 FILLING | Tank collects water while the pump remains OFF and drain stays closed. |
+| 🔵 CHECKING | ESP32 evaluates the TDS reading after the tank reaches the checking threshold. |
+| 🟢 REUSING | Pump transfers water for reuse when TDS is within the configured limit. |
+| 🔴 DRAINING | Servo opens the drain when TDS exceeds the configured limit. |
+| ⚪ EMPTY_LOCK | System waits for the next collection cycle. |
+
+### State Transition Diagram
+
+```mermaid
+stateDiagram-v2
+    [*] --> FILLING
+
+    FILLING --> CHECKING : Water Level >= 90%
+
+    CHECKING --> REUSING : TDS <= 500 ppm
+    CHECKING --> DRAINING : TDS > 500 ppm
+
+    REUSING --> EMPTY_LOCK : Tank Empty
+    DRAINING --> EMPTY_LOCK : Tank Empty
+
+    EMPTY_LOCK --> CHECKING : New Collection Reaches 90%
+```
+
+---
+
+## 💻 Software Requirements
+
+| Software / Tool | Purpose |
+|---|---|
+| Arduino IDE | Programming and uploading ESP32 code |
+| VS Code | Code editing and project management |
 | Git | Version control |
-| GitHub Account | Hosting the project online |
+| GitHub | Project hosting |
 | Blynk IoT | Remote monitoring and control |
 
-### Required Arduino Libraries
+### 📚 Required Arduino Libraries
 
-Install these libraries through the Arduino IDE Library Manager:
+Install the following libraries through Arduino IDE Library Manager:
 
 1. Adafruit GFX Library
 2. Adafruit SSD1306
 3. ESP32Servo
-4. Blynk library, if using the Blynk-enabled sketch
+4. Blynk Library (if using Blynk-enabled code)
 
-The following libraries are normally included with the ESP32 Arduino core:
+The following libraries are generally included with the ESP32 Arduino core:
 
 - WiFi
 - WebServer
@@ -202,62 +428,62 @@ The following libraries are normally included with the ESP32 Arduino core:
 ### Installing ESP32 Board Support
 
 1. Open Arduino IDE.
-2. Go to Preferences.
+2. Go to File → Preferences.
 3. Find Additional Boards Manager URLs.
-4. Add the official Espressif ESP32 board package URL:
+4. Add:
 
-   `https://espressif.github.io/arduino-esp32/package_esp32_index.json`
+```text
+https://espressif.github.io/arduino-esp32/package_esp32_index.json
+```
 
 5. Open Boards Manager.
 6. Search for ESP32.
-7. Install the ESP32 board package.
-8. Select your ESP32 board from Tools → Board.
+7. Install the Espressif ESP32 board package.
+8. Select the appropriate ESP32 board.
 
 ---
 
-## 🚀 7. How to Build This Project
+## 🚀 Installation & Setup
 
-Follow these steps in order.
+Follow these steps to build and run the project.
 
-### Step 1: Collect the Components
+### Step 1: Clone the Repository
 
-Arrange all the components listed in the Components Required section.
+Open your terminal and execute:
 
-Check the voltage and current requirements of each module.
+```bash
+git clone https://github.com/YOUR_USERNAME/Smart-Rainwater-Harvesting.git
+```
 
-### Step 2: Understand the Connections
+Navigate into the project directory:
 
-Use the ESP32 pin connection table in this README.
+```bash
+cd Smart-Rainwater-Harvesting
+```
 
-Connect the sensors, OLED, LEDs, buzzer, relay, and servo.
+### Step 2: Install Required Libraries
 
-Do not connect the pump until you have tested the relay.
+Install the Arduino libraries mentioned in the Software Requirements section.
 
-### Step 3: Connect the ESP32
+### Step 3: Connect the Hardware
 
-Connect your ESP32 board to your computer using a USB cable.
+Follow the GPIO connection table and safety instructions.
 
-Open Arduino IDE and select the correct ESP32 board and COM port.
+### Step 4: Open the Arduino Code
 
-### Step 4: Install the Libraries
+Open:
 
-Install all the required libraries mentioned above.
+```text
+Smart_Rainwater_Harvesting.ino
+```
 
-Restart the Arduino IDE if needed.
+using Arduino IDE.
 
-### Step 5: Open the Project Code
+### Step 5: Configure Credentials
 
-Open the `.ino` file available in this repository.
+Add your own Wi-Fi and Blynk credentials locally if required by your sketch.
 
-Read the code and check the pin definitions.
-
-### Step 6: Configure Your Credentials
-
-The GitHub version does not contain personal Wi-Fi or Blynk credentials.
-
-If you want to use Blynk Cloud or connect the ESP32 to your router, enter your own credentials locally.
-
-For example:
+Example:
 
 ```cpp
 char ssid[] = "YOUR_WIFI_NAME";
@@ -265,156 +491,79 @@ char pass[] = "YOUR_WIFI_PASSWORD";
 char auth[] = "YOUR_BLYNK_AUTH_TOKEN";
 ```
 
-Use your own Blynk Template ID and other required settings if your sketch asks for them.
+Never upload real passwords or authentication tokens to a public repository.
 
-**Never commit your real passwords or authentication tokens to a public GitHub repository.**
-
-### Step 7: Upload the Code
+### Step 6: Upload the Code
 
 1. Connect the ESP32 to your computer.
-2. Select the correct board.
+2. Select the correct ESP32 board.
 3. Select the correct COM port.
-4. Click Verify to compile the code.
+4. Click Verify.
 5. Click Upload.
-6. Open Serial Monitor at 115200 baud to check the output.
+6. Open Serial Monitor at 115200 baud.
 
-### Step 8: Test the Sensors
+### Step 7: Test the Components
 
-Before running the automatic system, check:
+Test the ultrasonic sensor, TDS sensor, OLED, relay, pump, servo, LEDs and buzzer individually before testing the complete system.
 
-- Does the ultrasonic sensor show the correct distance?
-- Does the water-level percentage change?
-- Does the TDS sensor give a reading?
-- Does the OLED display the information correctly?
+### Step 8: Run the System
 
-### Step 9: Test the Relay and Pump
+Add water gradually and observe the system's automatic decisions.
 
-Test the relay with the pump disconnected first.
-
-Confirm that the relay switches OFF and ON as expected.
-
-Then connect the pump using its external power supply and relay contacts.
-
-### Step 10: Test the Servo
-
-Check whether the servo:
-
-- Moves to 0° when the drain is closed.
-- Moves to 90° when the drain is open.
-
-Make sure the mechanical drain gate is not blocked.
-
-### Step 11: Test the Complete System
-
-Add water gradually and observe the automatic process.
-
-Do not leave the system unattended during initial testing.
+Do not leave the prototype unattended during initial testing.
 
 ---
 
-## ⚙️ 8. Understanding the Automatic Working Logic
+## 📱 Local Web Dashboard
 
-The system uses five main states.
+The ESP32 creates a Wi-Fi hotspot for local monitoring and control.
 
-| State | What Happens |
-|---|---|
-| FILLING | Tank collects water. Pump remains OFF and drain stays closed. |
-| CHECKING | ESP32 checks the TDS reading after the tank reaches the checking level. |
-| REUSING | If TDS is below the selected 500 ppm limit, the pump starts and green LED turns ON. |
-| DRAINING | If TDS is above 500 ppm, the pump remains OFF, the servo opens the drain, and red LED turns ON. |
-| EMPTY_LOCK | Pump and drain remain OFF/closed until the next collection cycle. |
-
-### Project Calibration Values
-
-These are the starting values used in the project code:
-
-| Setting | Value |
-|---|---:|
-| Empty Tank Distance | 10.5 cm |
-| Full Tank Distance | 2.0 cm |
-| Checking Water Level | 90% |
-| TDS Decision Limit | 500 ppm |
-| OLED I2C Address | 0x3C |
-
-### 🛠️ Changing the Tank Size or Height
-
-You do not have to use exactly the same tank dimensions as this project. You can use a tank of a different height by changing the distance calibration values in the ESP32 code.
-
-Find these lines in your `.ino` file:
-
-```cpp
-const float EMPTY_DISTANCE = 10.5;
-const float FULL_DISTANCE  = 2.0;
-```
-
-Change the values according to your tank:
-
-- `EMPTY_DISTANCE`: Distance from the ultrasonic sensor to the water level when the tank is considered empty.
-- `FULL_DISTANCE`: Distance from the ultrasonic sensor to the water level when the tank is considered full.
-
-**How to calibrate your tank:**
-
-1. Mount the ultrasonic sensor at the top of your tank, facing down towards the water.
-2. Measure the distance from the sensor to the bottom of the empty tank.
-3. Use this measurement for `EMPTY_DISTANCE`.
-4. Fill the tank to the maximum safe water level.
-5. Measure the distance from the sensor to the water surface.
-6. Use this measurement for `FULL_DISTANCE`.
-7. Upload the updated code and test the displayed water-level percentage.
-
-**Example:** If your empty tank distance is 20 cm and your full tank distance is 3 cm, use:
-
-```cpp
-const float EMPTY_DISTANCE = 20.0;
-const float FULL_DISTANCE  = 3.0;
-```
-
-Make sure the sensor is mounted securely and that the water surface is within its reliable measuring range. Keep the full-water measurement above the actual maximum water level to avoid overflow.
-
-The checking threshold and other distance-related logic may also need adjustment if you change the tank design.
-
-You may need to change the TDS calibration according to your sensor as well. The 500 ppm value is a project decision threshold, not a guarantee of drinking-water safety.
-
----
-
-## 📱 9. Local Webpage
-
-The ESP32 creates its own Wi-Fi hotspot for local monitoring and control.
+### How to Access
 
 1. Power ON the ESP32.
-2. Connect your phone or computer to the Wi-Fi hotspot configured in the code.
-3. Open a browser.
-4. Enter:
+2. Connect your phone or computer to the configured ESP32 Wi-Fi hotspot.
+3. Open a web browser.
+4. Visit:
 
-   `http://192.168.4.1`
+```text
+http://192.168.4.1
+```
 
-The webpage can show:
+### Dashboard Information
 
-- Water level
-- Water distance
-- TDS reading
-- Pump status
-- Drain status
-- Operating mode
-- System state
+The local webpage provides:
 
-It also provides AUTO/MANUAL mode and manual pump and drain controls.
+- 💧 Water level percentage.
+- 📏 Sensor distance.
+- 🧪 TDS reading.
+- 🚰 Pump status.
+- 🔄 Drain status.
+- ⚙️ Operating mode.
+- 📊 Current system state.
+
+It also supports:
+
+- AUTO / MANUAL mode selection.
+- Manual pump control.
+- Manual drain control.
 
 Manual controls are blocked while AUTO mode is active.
 
 ---
 
-## ☁️ 10. Blynk IoT Integration
+## ☁️ Blynk IoT Integration
 
-The project can also use Blynk IoT for monitoring and control over the internet.
+The project supports Blynk IoT for remote monitoring and control over the internet.
 
-Configure your own Blynk template, device, authentication token, and virtual pins.
+Configure your own Blynk template, device and authentication token.
+
+### Virtual Pin Configuration
 
 | Virtual Pin | Function |
 |---|---|
 | V0 | Water Level |
 | V1 | Distance |
-| V2 | TDS |
+| V2 | TDS Reading |
 | V3 | Pump Status |
 | V4 | Drain Status |
 | V5 | Operating Mode |
@@ -424,75 +573,134 @@ Configure your own Blynk template, device, authentication token, and virtual pin
 | V10 | Manual Pump Control |
 | V11 | Manual Drain Control |
 
-Blynk setup is optional for anyone who only wants to test the basic hardware and local webpage features. Follow the configuration required by the particular sketch in this repository.
+Blynk integration is optional. The hardware and local monitoring features can be tested independently, subject to the configuration in the source code.
 
 ---
 
-## 🧪 11. Troubleshooting
+## 📊 Calibration & Configuration
 
-| Problem | Things to Check |
+The following are the starting calibration values used in the project.
+
+| Parameter | Value |
+|---|---:|
+| Empty Tank Distance | 10.5 cm |
+| Full Tank Distance | 2.0 cm |
+| Checking Water Level | 90% |
+| TDS Decision Threshold | 500 ppm |
+| OLED I2C Address | 0x3C |
+
+### Changing Tank Dimensions
+
+Find these definitions in the Arduino sketch:
+
+```cpp
+const float EMPTY_DISTANCE = 10.5;
+const float FULL_DISTANCE  = 2.0;
+```
+
+Change them according to your tank dimensions.
+
+- `EMPTY_DISTANCE`: Distance from the sensor to the water surface when the tank is considered empty.
+- `FULL_DISTANCE`: Distance from the sensor to the water surface when the tank is considered full.
+
+The TDS threshold can also be adjusted according to your project requirements and sensor calibration.
+
+**Note:** A TDS reading alone cannot determine whether water is safe for drinking.
+
+---
+
+## 🧪 Troubleshooting
+
+| Problem | Possible Solution |
 |---|---|
-| OLED is blank | Check SDA, SCL, VCC, GND and I2C address. |
-| Ultrasonic sensor shows incorrect distance | Check TRIG, ECHO and the voltage divider. |
-| TDS reading is unstable | Check sensor wiring, power, calibration and water sample conditions. |
-| Relay is always ON | Check relay polarity, IN connection and control logic. |
-| Pump does not run | Check external power, relay contacts and pump polarity. |
-| Servo does not move | Check signal pin, external supply and common GND. |
-| ESP32 keeps restarting | Check power supply capacity and loose connections. |
-| Blynk does not connect | Check internet access, Wi-Fi credentials, template settings and token. |
-| Local webpage does not open | Connect to the ESP32 hotspot and check the configured IP address. |
+| OLED is blank | Check I2C wiring, power and address. |
+| Ultrasonic readings are incorrect | Check TRIG, ECHO and voltage divider. |
+| TDS readings fluctuate | Check sensor wiring, power and calibration. |
+| Relay remains ON | Verify active-LOW relay configuration. |
+| Pump does not work | Check external power and relay contacts. |
+| Servo does not move | Check external power and common GND. |
+| ESP32 restarts repeatedly | Check power supply capacity and connections. |
+| Blynk does not connect | Check Wi-Fi and authentication settings. |
+| Local webpage does not open | Connect to the correct ESP32 hotspot. |
 
-Always disconnect power before changing hardware connections.
+Always disconnect power before modifying circuit connections.
 
 ---
 
+## 🎯 Learning Outcomes
 
-## 🎯 12. Learning Outcomes
+Building this project provides practical experience with:
 
-By building this project, beginners can learn:
-
-- ESP32 programming.
-- Reading analog and digital sensors.
+- ESP32 microcontroller programming.
+- Arduino IDE and embedded C++.
 - Ultrasonic distance measurement.
+- Analog sensor interfacing.
 - Water-level calculations.
-- Relay-based pump control.
+- Relay-based automation.
 - Servo motor control.
 - OLED display programming.
-- Basic IoT concepts.
-- Web server development.
+- State-machine-based automation.
+- Local web server development.
 - Blynk IoT integration.
-- Git and GitHub project management.
+- Git and GitHub version control.
 
 ---
 
-## 🔮 13. Future Improvements
+## 🔮 Future Improvements
 
-Some possible improvements include:
+Possible upgrades for future versions:
 
-- Adding rain detection.
-- Improving the filtration system.
-- Adding more water-quality sensors.
-- Adding water-flow measurement.
-- Storing sensor readings in a database.
-- Adding mobile notifications.
-- Improving the tank design.
-- Adding solar power.
-- Adding leakage detection.
-
----
-
-## 📜 14. Disclaimer
-
-This is an educational prototype created to demonstrate rainwater collection, water-level monitoring, basic TDS-based decisions, automation, and IoT.
-
-The system does not certify water as safe for drinking. Proper water testing and treatment are required before any drinking-water use.
-
-Always follow electrical and water safety precautions while building the project.
+- 🌧️ Rain detection and rainfall measurement.
+- 🚰 Water-flow monitoring.
+- 🧪 Additional water-quality sensors.
+- 🧹 Improved filtration mechanism.
+- 📊 Cloud-based sensor data storage.
+- 📲 Mobile notifications.
+- ☀️ Solar-powered operation.
+- 🚨 Leakage detection.
+- 📈 Historical water usage analytics.
 
 ---
 
-## ⭐ Support
+## ⚠️ Safety & Disclaimer
 
-If you find this project useful, consider giving the repository a star on GitHub!
+This project is an educational prototype designed to demonstrate rainwater collection, water-level monitoring, TDS-based decision-making and IoT automation.
 
-Happy Building! 🌱
+**Important safety considerations:**
+
+1. Never power the water pump directly from an ESP32 GPIO.
+2. Use suitable external power supplies for the pump and servo.
+3. Use a voltage divider for the HC-SR04 ECHO signal.
+4. Keep water away from exposed electronic connections.
+5. Check module voltage and current requirements.
+6. Do not allow the pump to run dry.
+7. Disconnect power before modifying the circuit.
+
+⚠️ **Water Quality Disclaimer:** TDS measurement alone does not establish that water is safe for drinking. Proper water testing and treatment are necessary before drinking-water use.
+
+---
+
+## 📜 License
+
+This project is distributed under the license specified in the [`LICENSE`](LICENSE) file.
+
+Please review the license before using, modifying or redistributing the project.
+
+---
+
+## ⭐ Support the Project
+
+If you find this project useful:
+
+- ⭐ Star this repository.
+- 🍴 Fork it and experiment with improvements.
+- 🐛 Report bugs or suggest improvements through Issues.
+- 🤝 Contribute to making the project better.
+
+<p align="center">
+  Made with ❤️ using ESP32, Arduino and IoT.
+</p>
+
+<p align="center">
+  <b>🌱 Save Water. Reuse Smartly. Build Sustainably. 🌧️</b>
+</p>
